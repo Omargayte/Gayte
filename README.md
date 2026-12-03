@@ -1,7 +1,7 @@
 ### Hi there, I'm Omar Hussein 👋 | AI Researcher & Workflow Automation Engineer
 
 📍 Based in Ankara, Turkey  
-💼 Independent Contractor / AI Specialist on Mercor (Odin & Senior Writer tracks)  
+💼 Independent Contractor / AI Specialist on Mercor   
 
 ---
 
